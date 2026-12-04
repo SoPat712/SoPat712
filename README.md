@@ -42,11 +42,11 @@ I'm Josh! I like to make things for myself and sometimes other people!
 :zap: **Recent Activity**
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [3.0.0-beta.4](https://github.com/SoPat712/allstarr/releases/tag/v3.0.0-beta.4) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
-2. 🚀 Published release [3.0.0-beta.3](https://github.com/SoPat712/allstarr/releases/tag/v3.0.0-beta.3) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
-3. 🚀 Published release [v3.0.0-beta.2](https://github.com/SoPat712/allstarr/releases/tag/v3.0.0-beta.2) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
-4. 🗣 Commented on [#28](https://github.com/SoPat712/allstarr/issues/28#issuecomment-7306998810) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
-5. 🚀 Published release [v3.0.0-beta.1](https://github.com/SoPat712/allstarr/releases/tag/v3.0.0-beta.1) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
+1. 🗣 Commented on [#30](https://github.com/SoPat712/allstarr/issues/30#issuecomment-7412349643) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
+2. 🗣 Commented on [#29](https://github.com/SoPat712/allstarr/issues/29#issuecomment-7412348286) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
+3. 🚀 Published release [3.0.0-beta.6](https://github.com/SoPat712/allstarr/releases/tag/v3.0.0-beta.6) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
+4. 🚀 Published release [3.0.0-beta.5](https://github.com/SoPat712/allstarr/releases/tag/v3.0.0-beta.5) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
+5. 🚀 Published release [3.0.0-beta.4](https://github.com/SoPat712/allstarr/releases/tag/v3.0.0-beta.4) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
 <!--END_SECTION:activity-->
 
 ![](https://hit.yhype.me/github/profile?account_id=30350506)

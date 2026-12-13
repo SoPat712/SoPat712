@@ -42,11 +42,11 @@ I'm Josh! I like to make things for myself and sometimes other people!
 :zap: **Recent Activity**
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#19](https://github.com/SoPat712/degoog-toolkit/issues/19#issuecomment-7631196490) in [SoPat712/degoog-toolkit](https://github.com/SoPat712/degoog-toolkit)
-2. ℹ️ Labeled issue [#32](https://github.com/SoPat712/allstarr/issues/32) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
-3. 🚀 Published release [3.0.0-beta.9](https://github.com/SoPat712/allstarr/releases/tag/v3.0.0-beta.9) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
-4. ℹ️ Labeled issue [#32](https://github.com/SoPat712/allstarr/issues/32) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
-5. ℹ️ Labeled issue [#31](https://github.com/SoPat712/allstarr/issues/31) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
+1. ℹ️ Labeled issue [#35](https://github.com/SoPat712/allstarr/issues/35) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
+2. ℹ️ Labeled issue [#35](https://github.com/SoPat712/allstarr/issues/35) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
+3. ℹ️ Labeled issue [#34](https://github.com/SoPat712/allstarr/issues/34) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
+4. ℹ️ Labeled issue [#34](https://github.com/SoPat712/allstarr/issues/34) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
+5. ℹ️ Labeled issue [#33](https://github.com/SoPat712/allstarr/issues/33) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
 <!--END_SECTION:activity-->
 
 ![](https://hit.yhype.me/github/profile?account_id=30350506)

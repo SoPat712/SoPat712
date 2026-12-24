@@ -42,10 +42,10 @@ I'm Josh! I like to make things for myself and sometimes other people!
 :zap: **Recent Activity**
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [3.0.0-beta.15](https://github.com/SoPat712/allstarr/releases/tag/v3.0.0-beta.15) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
-2. 🚀 Published release [3.0.0-beta.14](https://github.com/SoPat712/allstarr/releases/tag/v3.0.0-beta.14) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
-3. 🚀 Published release [3.0.0-beta.13](https://github.com/SoPat712/allstarr/releases/tag/v3.0.0-beta.13) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
-4. ℹ️ Assigned issue [#26](https://github.com/SoPat712/allstarr/issues/26) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
+1. ❌ Closed PR [#25](https://github.com/SoPat712/degoog-toolkit/pull/25) in [SoPat712/degoog-toolkit](https://github.com/SoPat712/degoog-toolkit)
+2. 🗣 Commented on [#25](https://github.com/SoPat712/degoog-toolkit/pull/25#issuecomment-8039301514) in [SoPat712/degoog-toolkit](https://github.com/SoPat712/degoog-toolkit)
+3. 🗣 Commented on [#24](https://github.com/SoPat712/degoog-toolkit/issues/24#issuecomment-8039272864) in [SoPat712/degoog-toolkit](https://github.com/SoPat712/degoog-toolkit)
+4. 🔒 Closed issue [#24](https://github.com/SoPat712/degoog-toolkit/issues/24) in [SoPat712/degoog-toolkit](https://github.com/SoPat712/degoog-toolkit)
 5. 🚀 Published release [3.0.0-beta.12](https://github.com/SoPat712/allstarr/releases/tag/v3.0.0-beta.12) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
 <!--END_SECTION:activity-->
 

@@ -42,11 +42,11 @@ I'm Josh! I like to make things for myself and sometimes other people!
 :zap: **Recent Activity**
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#47](https://github.com/SoPat712/Speeder/issues/47) in [SoPat712/Speeder](https://github.com/SoPat712/Speeder)
-2. ℹ️ Labeled issue [#49](https://github.com/SoPat712/Speeder/issues/49) in [SoPat712/Speeder](https://github.com/SoPat712/Speeder)
-3. ℹ️ Labeled issue [#49](https://github.com/SoPat712/Speeder/issues/49) in [SoPat712/Speeder](https://github.com/SoPat712/Speeder)
-4. ℹ️ Assigned issue [#49](https://github.com/SoPat712/Speeder/issues/49) in [SoPat712/Speeder](https://github.com/SoPat712/Speeder)
-5. 🗣 Commented on [#49](https://github.com/SoPat712/Speeder/issues/49#issuecomment-8099338666) in [SoPat712/Speeder](https://github.com/SoPat712/Speeder)
+1. 🎉 Merged PR [#472](https://github.com/degoog-org/degoog/pull/472) in [degoog-org/degoog](https://github.com/degoog-org/degoog)
+2. 🎉 Merged PR [#471](https://github.com/degoog-org/degoog/pull/471) in [degoog-org/degoog](https://github.com/degoog-org/degoog)
+3. 🔒 Closed issue [#47](https://github.com/SoPat712/Speeder/issues/47) in [SoPat712/Speeder](https://github.com/SoPat712/Speeder)
+4. ℹ️ Labeled issue [#49](https://github.com/SoPat712/Speeder/issues/49) in [SoPat712/Speeder](https://github.com/SoPat712/Speeder)
+5. ℹ️ Labeled issue [#49](https://github.com/SoPat712/Speeder/issues/49) in [SoPat712/Speeder](https://github.com/SoPat712/Speeder)
 <!--END_SECTION:activity-->
 
 ![](https://hit.yhype.me/github/profile?account_id=30350506)

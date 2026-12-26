@@ -42,11 +42,11 @@ I'm Josh! I like to make things for myself and sometimes other people!
 :zap: **Recent Activity**
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1114](https://github.com/DonutWare/Fladder/pull/1114#issuecomment-8070959224) in [DonutWare/Fladder](https://github.com/DonutWare/Fladder)
-2. 🚀 Published release [3.0.0-beta.16](https://github.com/SoPat712/allstarr/releases/tag/v3.0.0-beta.16) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
-3. 🗣 Commented on [#35](https://github.com/SoPat712/allstarr/issues/35#issuecomment-8069920304) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
-4. 🗣 Commented on [#34](https://github.com/SoPat712/allstarr/issues/34#issuecomment-8069920065) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
-5. 🗣 Commented on [#33](https://github.com/SoPat712/allstarr/issues/33#issuecomment-8069919832) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
+1. 🚀 Published release [3.0.0-beta.17](https://github.com/SoPat712/allstarr/releases/tag/v3.0.0-beta.17) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
+2. 🗣 Commented on [#1114](https://github.com/DonutWare/Fladder/pull/1114#issuecomment-8070959224) in [DonutWare/Fladder](https://github.com/DonutWare/Fladder)
+3. 🚀 Published release [3.0.0-beta.16](https://github.com/SoPat712/allstarr/releases/tag/v3.0.0-beta.16) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
+4. 🗣 Commented on [#35](https://github.com/SoPat712/allstarr/issues/35#issuecomment-8069920304) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
+5. 🗣 Commented on [#34](https://github.com/SoPat712/allstarr/issues/34#issuecomment-8069920065) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
 <!--END_SECTION:activity-->
 
 ![](https://hit.yhype.me/github/profile?account_id=30350506)

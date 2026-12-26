@@ -42,11 +42,11 @@ I'm Josh! I like to make things for myself and sometimes other people!
 :zap: **Recent Activity**
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [3.0.0-beta.18](https://github.com/SoPat712/allstarr/releases/tag/v3.0.0-beta.18) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
-2. 🚀 Published release [3.0.0-beta.17](https://github.com/SoPat712/allstarr/releases/tag/v3.0.0-beta.17) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
-3. 🗣 Commented on [#1114](https://github.com/DonutWare/Fladder/pull/1114#issuecomment-8070959224) in [DonutWare/Fladder](https://github.com/DonutWare/Fladder)
-4. 🚀 Published release [3.0.0-beta.16](https://github.com/SoPat712/allstarr/releases/tag/v3.0.0-beta.16) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
-5. 🗣 Commented on [#35](https://github.com/SoPat712/allstarr/issues/35#issuecomment-8069920304) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
+1. 🔒 Closed issue [#47](https://github.com/SoPat712/Speeder/issues/47) in [SoPat712/Speeder](https://github.com/SoPat712/Speeder)
+2. ℹ️ Labeled issue [#49](https://github.com/SoPat712/Speeder/issues/49) in [SoPat712/Speeder](https://github.com/SoPat712/Speeder)
+3. ℹ️ Labeled issue [#49](https://github.com/SoPat712/Speeder/issues/49) in [SoPat712/Speeder](https://github.com/SoPat712/Speeder)
+4. ℹ️ Assigned issue [#49](https://github.com/SoPat712/Speeder/issues/49) in [SoPat712/Speeder](https://github.com/SoPat712/Speeder)
+5. 🗣 Commented on [#49](https://github.com/SoPat712/Speeder/issues/49#issuecomment-8099338666) in [SoPat712/Speeder](https://github.com/SoPat712/Speeder)
 <!--END_SECTION:activity-->
 
 ![](https://hit.yhype.me/github/profile?account_id=30350506)

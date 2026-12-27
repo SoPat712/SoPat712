@@ -42,11 +42,11 @@ I'm Josh! I like to make things for myself and sometimes other people!
 :zap: **Recent Activity**
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#472](https://github.com/degoog-org/degoog/pull/472) in [degoog-org/degoog](https://github.com/degoog-org/degoog)
-2. 🎉 Merged PR [#471](https://github.com/degoog-org/degoog/pull/471) in [degoog-org/degoog](https://github.com/degoog-org/degoog)
-3. 🔒 Closed issue [#47](https://github.com/SoPat712/Speeder/issues/47) in [SoPat712/Speeder](https://github.com/SoPat712/Speeder)
-4. ℹ️ Labeled issue [#49](https://github.com/SoPat712/Speeder/issues/49) in [SoPat712/Speeder](https://github.com/SoPat712/Speeder)
-5. ℹ️ Labeled issue [#49](https://github.com/SoPat712/Speeder/issues/49) in [SoPat712/Speeder](https://github.com/SoPat712/Speeder)
+1. 💪 Opened PR [#195](https://github.com/ultimatejimmy/xray.koplugin/pull/195) in [ultimatejimmy/xray.koplugin](https://github.com/ultimatejimmy/xray.koplugin)
+2. 💪 Opened PR [#226](https://github.com/omer-faruq/assistant.koplugin/pull/226) in [omer-faruq/assistant.koplugin](https://github.com/omer-faruq/assistant.koplugin)
+3. ❌ Closed PR [#194](https://github.com/ultimatejimmy/xray.koplugin/pull/194) in [ultimatejimmy/xray.koplugin](https://github.com/ultimatejimmy/xray.koplugin)
+4. ❌ Closed PR [#225](https://github.com/omer-faruq/assistant.koplugin/pull/225) in [omer-faruq/assistant.koplugin](https://github.com/omer-faruq/assistant.koplugin)
+5. 💪 Opened PR [#194](https://github.com/ultimatejimmy/xray.koplugin/pull/194) in [ultimatejimmy/xray.koplugin](https://github.com/ultimatejimmy/xray.koplugin)
 <!--END_SECTION:activity-->
 
 ![](https://hit.yhype.me/github/profile?account_id=30350506)

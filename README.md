@@ -42,11 +42,11 @@ I'm Josh! I like to make things for myself and sometimes other people!
 :zap: **Recent Activity**
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#195](https://github.com/ultimatejimmy/xray.koplugin/pull/195) in [ultimatejimmy/xray.koplugin](https://github.com/ultimatejimmy/xray.koplugin)
-2. 💪 Opened PR [#226](https://github.com/omer-faruq/assistant.koplugin/pull/226) in [omer-faruq/assistant.koplugin](https://github.com/omer-faruq/assistant.koplugin)
-3. ❌ Closed PR [#194](https://github.com/ultimatejimmy/xray.koplugin/pull/194) in [ultimatejimmy/xray.koplugin](https://github.com/ultimatejimmy/xray.koplugin)
-4. ❌ Closed PR [#225](https://github.com/omer-faruq/assistant.koplugin/pull/225) in [omer-faruq/assistant.koplugin](https://github.com/omer-faruq/assistant.koplugin)
-5. 💪 Opened PR [#194](https://github.com/ultimatejimmy/xray.koplugin/pull/194) in [ultimatejimmy/xray.koplugin](https://github.com/ultimatejimmy/xray.koplugin)
+1. 🔒 Closed issue [#32](https://github.com/SoPat712/allstarr/issues/32) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
+2. 🔒 Closed issue [#33](https://github.com/SoPat712/allstarr/issues/33) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
+3. 🔒 Closed issue [#34](https://github.com/SoPat712/allstarr/issues/34) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
+4. 🔒 Closed issue [#35](https://github.com/SoPat712/allstarr/issues/35) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
+5. 🔒 Closed issue [#49](https://github.com/SoPat712/Speeder/issues/49) in [SoPat712/Speeder](https://github.com/SoPat712/Speeder)
 <!--END_SECTION:activity-->
 
 ![](https://hit.yhype.me/github/profile?account_id=30350506)

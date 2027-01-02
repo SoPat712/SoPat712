@@ -42,11 +42,11 @@ I'm Josh! I like to make things for myself and sometimes other people!
 :zap: **Recent Activity**
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [1.0.0](https://github.com/SoPat712/CastKit/releases/tag/1.0.0) in [SoPat712/CastKit](https://github.com/SoPat712/CastKit)
-2. 🎉 Merged PR [#94](https://github.com/degoog-org/official-extensions/pull/94) in [degoog-org/official-extensions](https://github.com/degoog-org/official-extensions)
-3. 🎉 Merged PR [#489](https://github.com/degoog-org/degoog/pull/489) in [degoog-org/degoog](https://github.com/degoog-org/degoog)
-4. 🎉 Merged PR [#493](https://github.com/degoog-org/degoog/pull/493) in [degoog-org/degoog](https://github.com/degoog-org/degoog)
-5. 🎉 Merged PR [#492](https://github.com/degoog-org/degoog/pull/492) in [degoog-org/degoog](https://github.com/degoog-org/degoog)
+1. 🗣 Commented on [#102](https://github.com/degoog-org/official-extensions/pull/102#issuecomment-8293443181) in [degoog-org/official-extensions](https://github.com/degoog-org/official-extensions)
+2. 🚀 Published release [3.0.0-beta.21](https://github.com/SoPat712/allstarr/releases/tag/v3.0.0-beta.21) in [SoPat712/allstarr](https://github.com/SoPat712/allstarr)
+3. 💪 Opened PR [#102](https://github.com/degoog-org/official-extensions/pull/102) in [degoog-org/official-extensions](https://github.com/degoog-org/official-extensions)
+4. ❌ Closed PR [#101](https://github.com/degoog-org/official-extensions/pull/101) in [degoog-org/official-extensions](https://github.com/degoog-org/official-extensions)
+5. 🗣 Commented on [#101](https://github.com/degoog-org/official-extensions/pull/101#issuecomment-8288372109) in [degoog-org/official-extensions](https://github.com/degoog-org/official-extensions)
 <!--END_SECTION:activity-->
 
 ![](https://hit.yhype.me/github/profile?account_id=30350506)
